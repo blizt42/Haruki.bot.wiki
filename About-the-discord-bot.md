@@ -138,7 +138,7 @@ Python modules
 
 # CODE IS Up till this version 1.5
 
-@ 5/16/2021 HarukiV1.6
+@ 7/9/2021 HarukiV1.6
 --------------------------------------
 ### Admin (Bot owner only)
 * Added `deletesongs` to clear songs in folder in case of errors
