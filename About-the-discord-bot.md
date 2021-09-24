@@ -20,7 +20,7 @@ Note
 
 Add bot to server
 ----------------------------
-DISCONTINUES 
+DISCONTINUED 
 
 Python modules
 ---------------------------
