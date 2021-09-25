@@ -154,3 +154,15 @@ Python modules
 
 > boat wifus ~Haruki
 
+@ 9/24/2021 HarukiV1.7
+--------------------------------
+### Music
+* Added `prandom` to generate a playlist of 10 songs from a text file
+* Added `suggest` to suggest a song to be added into the text file foe `prandom`
+* `play --suggest` is added to allow music to be played and suggested
+
+#### Known issues
+* ChatApi does not work on the raspberry pi server at the moment
+
+> Lost for songs? ~Haruki
+
