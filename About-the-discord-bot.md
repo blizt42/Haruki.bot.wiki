@@ -184,3 +184,24 @@ Python modules
 
 > I showed you my new mp3 player, please respond 0wO ~Haruki
 
+@ 10/28/2021 HarukiV1.7.2
+--------------------------------
+### Music
+* Direct https:// urls can now be entered into `play` command
+* Added `queue`, allows users to queue up songs before playing at one go
+* `queue` also allows youtube playlist to be entered, however, entries go up to 10, randomly selected, see `help queue` for usage
+* Added `playq`, the command to load in all the songs queued from `queue`
+
+#### Admin
+* `deletesongs` and `viewdownloaded` now works, use in server for its downloaded songs
+* Added `restart`, shutdowns scripts on windows, restart script on raspberry pi service
+
+#### Known issues
+* ChatApi does not work on the raspberry pi server at the moment
+* Songs are processed very slowly, waiting times vary based on song duration
+
+> Musicplayer.append(commands) ~Haruki
+
+
+
+
