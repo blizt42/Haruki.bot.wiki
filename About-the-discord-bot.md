@@ -202,6 +202,13 @@ Python modules
 
 > Musicplayer.append(commands) ~Haruki
 
+@ 3/26/2022 HarukiV1.7.3
+--------------------------------
+### Music
+* `queue` now allows playlist from spotify
+
+> Happy New Year!!! Wait what do you mean I am 3 months late?? ~Haruki
+
 
 
 
